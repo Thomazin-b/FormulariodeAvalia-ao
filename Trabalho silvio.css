@@ -1,0 +1,123 @@
+/* reset basico */
+*{
+  margin: 4;
+  padding: 10;
+  box-sizing: border-box;
+}
+
+body {
+    font-family:arial,sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background-color: #7d94c7;
+    }
+
+/* main content */
+main{
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 2rem;
+}
+
+/* Formulario */
+    .formulario-section {
+    background-color: #f9fafb;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgb(168, 157, 157);
+}
+
+.formulario-section h2{
+      color: #7d94c7;;
+      margin-bottom: 2rem;
+      text-align: center;
+}
+
+fieldset{
+      border: 2px double #7d94c7;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+legend{
+      font-weight: bold;
+      color:#4c5ab9;
+      padding: 0 0.5rem;
+}
+
+label{
+      display: block;
+      margin-bottom: 0.6rem;
+      font-weight: 500;
+      color:#4c5ab9
+}
+ input, select, textarea {
+    width: 98%;
+    padding: 0.8rem;
+    border:2px solid #4c5ab9;
+    border-radius: 15px;
+    font-size: 1rem;
+    margin-bottom: s0rem;
+    transition: border-color 0.9;
+ }
+
+ input:focus,select:focus,textarea:focus{
+      outline: none;
+      border-color: #7d94c7;
+      box-shadow: 0 0 10px #9ca3af
+
+    }
+.radio-group, .chekbox-group {
+      display:flex;
+      gap:1rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .radio-group input, .chekbox-group input{
+      width:auto ;
+      margin-right:0.5rem ;
+      margin-bottom: 0;
+    }
+
+    .radio-group label, .chekbox-group label{ 
+      display:flex;
+      align-items:center;
+      margin-bottom: 0;
+    }
+
+    /* botoes */
+    .botoes{
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    button{
+    background: linear-gradient(135deg,#7d94c7 0%,#4c5ab9 100%);
+    color:#f4f4f4;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0 0.5rem;
+    transition: transform 0.2s;
+    }
+
+    button:hover{
+      transform: translateY(-2px);
+    }
+
+    button[type="reset"] {
+      background:#7d94c7;
+    }
+
+    /* footer */
+    footer{
+      background-color: #4c5ab9;
+      color: #7d94c7;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top:3rem;
+    }

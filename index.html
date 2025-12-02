@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="Trabalho silvio.css">
+    
+    <title>Escola De Ingles</title>
+</head>
+<body>
+<main>
+    <section class="formulario-section">
+    <h2> Formulário De Avaliação  <h2>
+
+    <form method="get" action="enviaparaobancodedados.php"class="formulario">
+    <fieldset>
+    <legend>Dados Do Usuario</legend>
+
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="Email">Email:</label>
+    <input type="email" id="Email" name="Email" required>
+
+    <label for="Telefone">Telefone:</label>
+    <input type="tel" id="Telefone" name="Telefone" required>
+
+    <label for="Idade">Idade:</label>
+    <input type="number" id="idade" name="Idade" min="18" max=99>
+    </fieldset>
+
+    <fieldset>
+    <legend>Atendimento </legend>
+                <label for = Nivel >Nivel Da Satisfação:</label>
+                <select id="Nivel" name="Nivel" required>
+                <option value="">Selecione o Motivo</option>
+                <option value="PESSIMO">PESSIMO </option>
+                <option value="RUIM">RUIM </option>
+                <option value="BOA">BOA </option>
+                <option value="OTIMA">OTIMA </option>
+    </Select>
+    </fieldset>
+
+    <fieldset>
+    <legend>Tipo De Atendimento </legend>
+
+                <label></label>
+                <div class="radio-group">
+                <input type="radio" id="online" name="modalidade" value="online">
+                <label for="online">on-line</label>
+
+                <input type="radio" id="Presencial" name="modalidade" value="Presencial">
+                <label for="Presencial">Presencial</label>
+            </div>    
+            </fieldset>   
+
+            <fieldset>
+             <legend>Horário Do Atendimento</legend>
+            <div class="chekbox-group">
+
+                <input type="checkbox"id="Manha" name="horarios" value="Manha">
+                <label for="Manha">Manhã</label>
+
+                <input type="checkbox"id="Tarde" name="horarios" value="Tarde">
+                <label for="Tarde">Tarde</label>
+
+                <input type="checkbox"id="Noite" name="horarios" value="Noite">
+                <label for="Noite">Noite</label>
+            </div>
+            <label for="observacoes">Observaçoes:</label>
+            <textarea id="observaçoes" name="observaçoes" rows="4" placeholder="Conte-Nos Como Foi Sua Experiencia..."></textarea>
+            </fieldset>
+
+            <div class="botoes">
+                <button type="submit">Enviar Avaliação</button>
+                <button type="reset">Limpar Formulario</button>
+
+            </form>
+            </section>
+            </main>
+            <footer>
+            <p>&copy; Formulario De Avaliação. Todos os Direitos Reservados.</p>
+    </footer>
+    </body>
+    </html>
+
+            
+   
